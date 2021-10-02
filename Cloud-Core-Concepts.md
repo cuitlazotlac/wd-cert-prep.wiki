@@ -24,3 +24,18 @@
 * Organizations control security, compliance, or legal requirements
 
 
+***
+
+# Cloud Computing Advantages 
+* **High availability**: Depending on the SLA, your cloud-based apps can provide a continuous user experience with apparent downtime, even when things go wrong
+* **Scalability**: Apps in the cloud can scale : 
+1. Vertically: Increase compute capacity by adding RAM or CPUs to a virtual machine
+2. Horizontally: Increase compute capacity by adding instances of resources (+ VMs to the configuration)
+* **Elasticity**: You can configure cloud-based apps to take advantage of autoscaling, so your apps always have the resources they need
+* **Agility**: Deploy and configure cloud-based resources quickly as your app requirements change
+* **Geo-distribution**: Deploy apps to regional data centers around the globe
+* **Disaster Recovery**: By taking advantage of cloud-based backup services, data replication, and geo-distribution you ensure that the data are safe in the event of disaster
+
+ 
+
+
